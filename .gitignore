@@ -1,0 +1,13 @@
+#Data
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+
+#Python
+__pycache__/
+*.pyc 
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
